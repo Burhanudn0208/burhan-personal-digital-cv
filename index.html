@@ -1,0 +1,791 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Achmad Burhanudin Habibi — Personal Digital CV | Teknik Telekomunikasi</title>
+  <meta name="description" content="Personal Digital CV Achmad Burhanudin Habibi, mahasiswa D4 Teknik Telekomunikasi Politeknik Negeri Semarang. Fokus pada jaringan komputer, fiber optik FTTH, antena mikrostrip RF, dan sistem IoT." />
+  <meta name="author" content="Achmad Burhanudin Habibi" />
+  <meta name="theme-color" content="#F3F5F8" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#09111B" media="(prefers-color-scheme: dark)" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Achmad Burhanudin Habibi — Personal Digital CV" />
+  <meta property="og:description" content="Portofolio dan CV Digital mahasiswa D4 Teknik Telekomunikasi: jaringan komputer, fiber optik, antena mikrostrip, dan IoT." />
+  <meta property="og:image" content="assets/profile.jpg" />
+
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="skipLink">Langsung ke konten utama</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#profile" aria-label="Beranda Achmad Burhanudin Habibi">
+        <span class="brand-mark" aria-hidden="true">ABH</span>
+        <span class="brand-text">
+          <span class="brand-name">Achmad Burhanudin</span>
+          <span class="brand-sub" data-i18n="brandSub">Teknik Telekomunikasi</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Navigasi Utama">
+        <ul class="nav-list">
+          <li><a href="#profile" data-i18n="navProfile">Profil</a></li>
+          <li><a href="#about" data-i18n="navAbout">Tentang</a></li>
+          <li><a href="#education" data-i18n="navEducation">Pendidikan</a></li>
+          <li><a href="#skills" data-i18n="navSkills">Keahlian</a></li>
+          <li><a href="#experience" data-i18n="navExperience">Pengalaman</a></li>
+          <li><a href="#projects" data-i18n="navProjects">Proyek</a></li>
+          <li><a href="#certificates" data-i18n="navCertificates">Sertifikat</a></li>
+          <li><a href="#contact" data-i18n="navContact">Kontak</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn-icon" id="lang-toggle" aria-label="Ganti bahasa ke English" title="ID / EN">
+          <span class="mono-tag" id="lang-label">ID</span>
+        </button>
+        <button type="button" class="btn-icon" id="theme-toggle" aria-label="Aktifkan mode gelap lab" aria-pressed="false" title="Ganti tema tampilan">
+          <svg class="icon icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+        <button type="button" class="btn btn-secondary btn-sm no-print" id="print-cv">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+            <path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6"></path>
+            <rect x="6" y="14" width="12" height="8" rx="1"></rect>
+          </svg>
+          <span data-i18n="btnPrint">Cetak CV</span>
+        </button>
+        <button type="button" class="btn-icon nav-toggle" id="nav-toggle" aria-controls="mobile-drawer" aria-expanded="false" aria-label="Buka menu navigasi">
+          <svg class="icon icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <nav aria-label="Navigasi Mobile">
+        <ul class="mobile-nav-list">
+          <li><a href="#profile" data-i18n="navProfile">Profil</a></li>
+          <li><a href="#about" data-i18n="navAbout">Tentang</a></li>
+          <li><a href="#education" data-i18n="navEducation">Pendidikan</a></li>
+          <li><a href="#skills" data-i18n="navSkills">Keahlian</a></li>
+          <li><a href="#experience" data-i18n="navExperience">Pengalaman</a></li>
+          <li><a href="#projects" data-i18n="navProjects">Proyek</a></li>
+          <li><a href="#certificates" data-i18n="navCertificates">Sertifikat</a></li>
+          <li><a href="#contact" data-i18n="navContact">Kontak</a></li>
+        </ul>
+        <button type="button" class="btn btn-secondary mobile-print-btn no-print" id="mobile-print-cv">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+            <path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6"></path>
+            <rect x="6" y="14" width="12" height="8" rx="1"></rect>
+          </svg>
+          <span data-i18n="btnPrint">Cetak CV</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- 1. PERSONAL PROFILE (HERO) -->
+    <section class="hero-section" id="profile" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="status-line">
+            <span class="signal-dot" aria-hidden="true"></span>
+            <span data-i18n="heroStatus">D4 Teknik Telekomunikasi · Politeknik Negeri Semarang</span>
+          </div>
+
+          <h1 id="hero-title" class="hero-title">Achmad Burhanudin Habibi</h1>
+
+          <p class="hero-lead" data-i18n="heroLead">
+            Mahasiswa Teknik Elektro dengan pengalaman magang Ops Support IPCore (Divisi NetDev) di PT. Weave. Berfokus pada konfigurasi perangkat MikroTik, Huawei, Nokia, sistem fiber optik FTTH, antena mikrostrip RF, serta pengembangan IoT.
+          </p>
+
+          <dl class="hero-specs">
+            <div class="spec-item">
+              <dt data-i18n="specFocusLabel">Fokus Utama</dt>
+              <dd data-i18n="specFocusValue">IPCore, Fiber Optik &amp; RF</dd>
+            </div>
+            <div class="spec-item">
+              <dt data-i18n="specToolsLabel">Perangkat &amp; Vendor</dt>
+              <dd>MikroTik · Huawei · Nokia · Cisco</dd>
+            </div>
+            <div class="spec-item">
+              <dt data-i18n="specCertLabel">Pengalaman &amp; Sertifikasi</dt>
+              <dd data-i18n="specCertValue">Magang PT. Weave · CCNA Netacad</dd>
+            </div>
+          </dl>
+
+          <div class="hero-actions no-print">
+            <a class="btn btn-primary" href="#projects">
+              <span data-i18n="btnViewProjects">Lihat Proyek</span>
+            </a>
+            <a class="btn btn-secondary" href="#contact">
+              <span data-i18n="btnContact">Hubungi Saya</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-lab-panel" aria-label="Panel Profil dan Simulasi Sinyal Interaktif">
+          <div class="lab-toolbar">
+            <span class="lab-id">SIGNAL LAB // ABH-2026</span>
+            <button type="button" class="lab-pause-btn" id="canvas-toggle" aria-pressed="false" data-i18n="btnPauseSignal">Jeda Animasi</button>
+          </div>
+
+          <div class="lab-stage">
+            <canvas id="signal-canvas" width="520" height="420" aria-hidden="true"></canvas>
+            <div class="portrait-card">
+              <div class="portrait-frame">
+                <img
+                  src="assets/profile.jpg"
+                  alt="Foto profil Achmad Burhanudin Habibi"
+                  width="505"
+                  height="646"
+                  loading="eager"
+                />
+              </div>
+              <div class="portrait-meta">
+                <span class="portrait-name">Achmad Burhanudin H.</span>
+                <span class="portrait-loc" data-i18n="portraitLoc">Semarang &amp; Cilacap, ID</span>
+              </div>
+            </div>
+
+            <div class="telemetry-readout" id="telemetry-readout" aria-live="polite">
+              <span class="telemetry-k" id="telemetry-label">RF PATCH · CST STUDIO</span>
+              <span class="telemetry-v" id="telemetry-value">2.45 GHz · S11 -18.4 dB</span>
+            </div>
+          </div>
+
+          <div class="lab-mode-tabs" role="tablist" aria-label="Pilih visualisasi disiplin teknik">
+            <button type="button" class="lab-tab is-active" role="tab" aria-selected="true" data-mode="rf">
+              RF &amp; Antena
+            </button>
+            <button type="button" class="lab-tab" role="tab" aria-selected="false" data-mode="fiber">
+              IPCore &amp; Fiber
+            </button>
+            <button type="button" class="lab-tab" role="tab" aria-selected="false" data-mode="iot">
+              IoT Fogponic
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. ABOUT ME -->
+    <section class="section section-surface" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="about-title" data-i18n="aboutTitle">Tentang Saya</h2>
+          <p class="section-intro" data-i18n="aboutIntro">
+            Minat teknis, karakter kerja, serta arah pengembangan karier di bidang rekayasa telekomunikasi.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-narrative">
+            <p data-i18n="aboutP1">
+              Saya adalah mahasiswa aktif Program Studi D4 Teknik Telekomunikasi, Jurusan Teknik Elektro di Politeknik Negeri Semarang. Ketertarikan saya berpusat pada bagaimana infrastruktur jaringan dan sistem nirkabel bekerja secara presisi—mulai dari level fisik seperti desain antena mikrostrip dan penyambungan jalur fiber optik, hingga konfigurasi routing serta pemantauan perangkat IoT.
+            </p>
+            <p data-i18n="aboutP2">
+              Selain proyek laboratorium menggunakan CST Studio Suite, Cisco Packet Tracer, EasyEDA, dan Arduino IDE, saya mendapatkan pengalaman industri secara langsung saat magang di PT. Weave (Divisi NetDev, Sub Divisi IPCore) sebagai Ops Support—menangani konfigurasi perangkat MikroTik, Huawei, dan Nokia serta maintenance di beberapa site. Pengalaman sebagai Floor Director dalam tim broadcasting talkshow edukatif juga melatih koordinasi tim dan komunikasi di bawah tekanan waktu.
+            </p>
+            <p data-i18n="aboutP3">
+              Tujuan karier saya adalah berkontribusi sebagai Network Engineer, Fiber Optic/FTTH Engineer, atau IoT &amp; RF Systems Engineer yang mampu merancang sistem telekomunikasi yang andal, terukur, dan berdampak langsung bagi kebutuhan operasional.
+            </p>
+          </div>
+
+          <aside class="profile-datasheet" aria-label="Ringkasan Data Akademik dan Profesional">
+            <h3 class="datasheet-title" data-i18n="datasheetTitle">Ringkasan Identitas</h3>
+            <dl class="datasheet-list">
+              <div class="datasheet-row">
+                <dt data-i18n="dsName">Nama Lengkap</dt>
+                <dd>Achmad Burhanudin Habibi</dd>
+              </div>
+              <div class="datasheet-row">
+                <dt data-i18n="dsNim">NIM</dt>
+                <dd class="mono-tag">4.31.23.3.01</dd>
+              </div>
+              <div class="datasheet-row">
+                <dt data-i18n="dsCampus">Institusi</dt>
+                <dd>Politeknik Negeri Semarang</dd>
+              </div>
+              <div class="datasheet-row">
+                <dt data-i18n="dsMajor">Program Studi</dt>
+                <dd data-i18n="dsMajorValue">D4 Teknik Telekomunikasi</dd>
+              </div>
+              <div class="datasheet-row">
+                <dt data-i18n="dsLocation">Domisili</dt>
+                <dd>Semarang / Cilacap, Jawa Tengah</dd>
+              </div>
+              <div class="datasheet-row">
+                <dt data-i18n="dsLang">Bahasa</dt>
+                <dd data-i18n="dsLangValue">Indonesia (Native), Inggris (Intermediate)</dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. EDUCATION -->
+    <section class="section" id="education" aria-labelledby="education-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="education-title" data-i18n="eduTitle">Pendidikan</h2>
+          <p class="section-intro" data-i18n="eduIntro">
+            Riwayat pendidikan formal yang membentuk fondasi analitis dan rekayasa telekomunikasi.
+          </p>
+        </div>
+
+        <ol class="timeline">
+          <li class="timeline-item">
+            <div class="timeline-period">
+              <span class="mono-pill">2023 – <span data-i18n="present">Sekarang</span></span>
+            </div>
+            <div class="timeline-body">
+              <h3>Politeknik Negeri Semarang</h3>
+              <p class="timeline-role" data-i18n="eduPolinesRole">Jurusan Teknik Elektro · Program Studi D4 Teknik Telekomunikasi</p>
+              <p class="timeline-desc" data-i18n="eduPolinesDesc">
+                Menempuh pendidikan vokasi terapan pada bidang jaringan komputer, sistem komunikasi serat optik, antena dan saluran transmisi, elektronika/PCB, Internet of Things, serta pemrograman web dan basis data.
+              </p>
+            </div>
+          </li>
+
+          <li class="timeline-item">
+            <div class="timeline-period">
+              <span class="mono-pill">2020 – 2023</span>
+            </div>
+            <div class="timeline-body">
+              <h3>SMA Negeri 1 Jeruklegi, Cilacap</h3>
+              <p class="timeline-role" data-i18n="eduSmaRole">Ilmu Pengetahuan Sosial (IPS)</p>
+              <p class="timeline-desc" data-i18n="eduSmaDesc">
+                Menyelesaikan pendidikan menengah atas di Kabupaten Cilacap sembari mengembangkan kemampuan komunikasi, manajemen waktu, dan kerja sama tim.
+              </p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 4. SKILLS -->
+    <section class="section section-surface" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="section-head section-head-split">
+          <div>
+            <h2 id="skills-title" data-i18n="skillsTitle">Keahlian &amp; Perangkat</h2>
+            <p class="section-intro" data-i18n="skillsIntro">
+              Kompetensi teknis, perangkat rekayasa, serta kemampuan nonteknis. Klik perangkat di bawah untuk menyorot proyek terkait.
+            </p>
+          </div>
+          <div class="filter-group" role="tablist" aria-label="Filter kategori keahlian">
+            <button type="button" class="filter-btn is-active" role="tab" aria-selected="true" data-skill-filter="all" data-i18n="filterAll">Semua</button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-skill-filter="hard" data-i18n="filterHard">Hardskill &amp; Tools</button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-skill-filter="soft" data-i18n="filterSoft">Softskill &amp; Bahasa</button>
+          </div>
+        </div>
+
+        <div class="skills-layout">
+          <div class="skill-panel" data-skill-category="hard">
+            <div class="panel-header">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="4" y="4" width="16" height="16" rx="2"></rect>
+                <rect x="9" y="9" width="6" height="6"></rect>
+                <path d="M15 2v2M15 20v2M2 15h2M2 9h2M20 15h2M20 9h2M9 2v2M9 20v2"></path>
+              </svg>
+              <h3 data-i18n="skillHardTitle">Kompetensi Teknis (Hardskill)</h3>
+            </div>
+            <ul class="skill-list">
+              <li>
+                <strong>Fiber Optic &amp; FTTH</strong>
+                <span data-i18n="skillFoDesc">Perancangan jalur, splicing, konektorisasi, dan pengujian link optik.</span>
+              </li>
+              <li>
+                <strong>Wireless Communication &amp; RF</strong>
+                <span data-i18n="skillRfDesc">Analisis propagasi dan perancangan antena mikrostrip menggunakan CST Studio Suite.</span>
+              </li>
+              <li>
+                <strong data-i18n="skillNetName">IPCore &amp; Multi-Vendor Network Configuration</strong>
+                <span data-i18n="skillNetDesc">Konfigurasi perangkat MikroTik, Huawei, Nokia, serta simulasi Router &amp; Switch (VLAN, subnetting, routing) dan maintenance site.</span>
+              </li>
+              <li>
+                <strong data-i18n="skillIoTName">Embedded Systems, PCB &amp; IoT</strong>
+                <span data-i18n="skillIoTDesc">Skematik/PCB di EasyEDA serta pemrograman sensor &amp; kontroler di Arduino IDE.</span>
+              </li>
+              <li>
+                <strong data-i18n="skillWebName">Pemrograman Web, Database &amp; Office</strong>
+                <span data-i18n="skillWebDesc">Pengembangan antarmuka kontrol berbasis web &amp; basis data, serta Microsoft Office (Word, Excel).</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="skill-panel" data-skill-category="soft">
+            <div class="panel-header">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+              </svg>
+              <h3 data-i18n="skillSoftTitle">Kemampuan Nonteknis &amp; Bahasa</h3>
+            </div>
+            <div class="tag-cloud" aria-label="Daftar softskill">
+              <span class="tag-chip">Teamwork</span>
+              <span class="tag-chip">Communication</span>
+              <span class="tag-chip">Creativity</span>
+              <span class="tag-chip">Responsibility</span>
+              <span class="tag-chip">Problem Solving</span>
+              <span class="tag-chip">Time Management</span>
+              <span class="tag-chip">Adaptability</span>
+            </div>
+            <div class="language-bars">
+              <div class="lang-item">
+                <div class="lang-head">
+                  <span data-i18n="langId">Bahasa Indonesia</span>
+                  <span class="mono-tag">Native</span>
+                </div>
+                <div class="meter" role="progressbar" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100" aria-label="Bahasa Indonesia Native">
+                  <span style="width: 100%"></span>
+                </div>
+              </div>
+              <div class="lang-item">
+                <div class="lang-head">
+                  <span data-i18n="langEn">Bahasa Inggris</span>
+                  <span class="mono-tag">Intermediate</span>
+                </div>
+                <div class="meter" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100" aria-label="Bahasa Inggris Intermediate">
+                  <span style="width: 70%"></span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tool-linker" data-skill-category="hard">
+          <div class="tool-linker-head">
+            <span class="tool-linker-label" data-i18n="toolLinkerLabel">Inspektor Perangkat — pilih tool untuk menyorot proyek yang menggunakannya:</span>
+            <button type="button" class="btn-link" id="clear-tool-filter" hidden data-i18n="toolReset">Reset sorotan</button>
+          </div>
+          <div class="tool-buttons" role="group" aria-label="Pilih perangkat lunak">
+            <button type="button" class="tool-chip" data-tool="CST Studio Suite">CST Studio Suite</button>
+            <button type="button" class="tool-chip" data-tool="Cisco Packet Tracer">Cisco Packet Tracer</button>
+            <button type="button" class="tool-chip" data-tool="EasyEDA">EasyEDA</button>
+            <button type="button" class="tool-chip" data-tool="Arduino IDE">Arduino IDE</button>
+            <button type="button" class="tool-chip" data-tool="FTTH">FTTH &amp; Splicing</button>
+            <button type="button" class="tool-chip" data-tool="Web & Database">Web &amp; Database</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. EXPERIENCE -->
+    <section class="section" id="experience" aria-labelledby="experience-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="experience-title" data-i18n="expTitle">Pengalaman</h2>
+          <p class="section-intro" data-i18n="expIntro">
+            Pengalaman magang industri jaringan IPCore, produksi tim penyiaran, serta rekayasa praktikum laboratorium teknik telekomunikasi.
+          </p>
+        </div>
+
+        <div class="exp-grid">
+          <article class="exp-card exp-card-featured">
+            <div class="exp-meta">
+              <span class="mono-pill" data-i18n="expWeavePeriod">2 Feb 2026 – 31 Jul 2026</span>
+              <span class="exp-org" data-i18n="expWeaveOrg">PT. Weave · Magang Industri (NetDev / IPCore)</span>
+            </div>
+            <h3 data-i18n="expWeaveTitle">Ops Support — Divisi NetDev (Sub Divisi IPCore)</h3>
+            <p data-i18n="expWeaveDesc">
+              Terlibat langsung dalam operasional dan dukungan teknis jaringan inti (IPCore) di bawah Divisi NetDev PT. Weave, mencakup konfigurasi perangkat multi-vendor serta pemeliharaan berkala di lapangan.
+            </p>
+            <ul class="exp-points">
+              <li data-i18n="expW1">Melakukan konfigurasi perangkat jaringan MikroTik, Huawei, dan Nokia sesuai kebutuhan operasional IPCore.</li>
+              <li data-i18n="expW2">Melaksanakan maintenance dan pengecekan perangkat jaringan di beberapa site yang ada.</li>
+            </ul>
+          </article>
+
+          <article class="exp-card">
+            <div class="exp-meta">
+              <span class="mono-pill" data-i18n="expTypeBroadcast">Tim Broadcasting</span>
+              <span class="exp-org" data-i18n="expOrgTalkshow">Acara Talkshow Edukatif</span>
+            </div>
+            <h3>Floor Director</h3>
+            <p data-i18n="expBroadcastDesc">
+              Bertanggung jawab mengarahkan alur teknis di lantai produksi selama acara talkshow edukatif berlangsung secara berkelompok. Mengatur ketepatan waktu (time-keeping), memberi isyarat (cue) kepada pembicara dan pengisi acara, serta memastikan koordinasi tim kamera dan audio berjalan sinkron.
+            </p>
+            <ul class="exp-points">
+              <li data-i18n="expB1">Koordinasi kru produksi dan narasumber secara real-time.</li>
+              <li data-i18n="expB2">Pengendalian rundown dan durasi segmen siaran.</li>
+            </ul>
+          </article>
+
+          <article class="exp-card">
+            <div class="exp-meta">
+              <span class="mono-pill">2023 – <span data-i18n="present">Sekarang</span></span>
+              <span class="exp-org">Politeknik Negeri Semarang</span>
+            </div>
+            <h3 data-i18n="expLabTitle">Rekayasa Lab &amp; Praktikum Telekomunikasi</h3>
+            <p data-i18n="expLabDesc">
+              Menjalankan rangkaian perancangan sistem di laboratorium Jurusan Teknik Elektro mencakup desain topologi jaringan komputer, perencanaan jalur fiber optik, simulasi antena mikrostrip, sistem kendali IoT fogponic, serta aplikasi web pemantauan debit air.
+            </p>
+            <ul class="exp-points">
+              <li data-i18n="expL1">Integrasi simulasi perangkat lunak (CST, Packet Tracer) dengan perangkat fisik (PCB EasyEDA, Arduino).</li>
+              <li data-i18n="expL2">Penyusunan laporan teknis, pengujian terminasi optik, dan validasi parameter sistem.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. PROJECTS -->
+    <section class="section section-surface" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-head section-head-split">
+          <div>
+            <h2 id="projects-title" data-i18n="projTitle">Proyek &amp; Hasil Karya</h2>
+            <p class="section-intro" data-i18n="projIntro">
+              Hasil perancangan akademik dan praktikum di bidang jaringan, serat optik, RF, IoT, web, dan broadcasting.
+            </p>
+          </div>
+
+          <div class="filter-group" role="tablist" aria-label="Filter kategori proyek">
+            <button type="button" class="filter-btn is-active" role="tab" aria-selected="true" data-project-filter="all" data-i18n="filterAll">Semua</button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-project-filter="network" data-i18n="filterNet">Jaringan &amp; Fiber</button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-project-filter="rf" data-i18n="filterRf">RF &amp; Antena</button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-project-filter="iot" data-i18n="filterIot">IoT &amp; Web</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <article class="project-card" data-category="iot" data-tools="Arduino IDE,EasyEDA" data-project-id="fogponic">
+            <div class="project-top">
+              <span class="project-course">Internet of Things</span>
+              <span class="project-num">01</span>
+            </div>
+            <h3 data-i18n="p1Title">Sistem IoT Monitoring &amp; Controlling Fogponic Selada</h3>
+            <p data-i18n="p1Desc">
+              Perancangan sistem pemantauan dan kontrol otomatis berbasis IoT untuk budidaya tanaman selada menggunakan metode kabut nutrisi fogponic.
+            </p>
+            <div class="project-tags">
+              <span>Arduino IDE</span>
+              <span>EasyEDA</span>
+              <span>Sensor &amp; Aktuator</span>
+            </div>
+            <button type="button" class="project-detail-btn" data-open-project="fogponic">
+              <span data-i18n="btnDetail">Lihat Detail</span>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"></path></svg>
+            </button>
+          </article>
+
+          <article class="project-card" data-category="rf" data-tools="CST Studio Suite" data-project-id="antenna">
+            <div class="project-top">
+              <span class="project-course">Antena &amp; Saluran Transmisi</span>
+              <span class="project-num">02</span>
+            </div>
+            <h3 data-i18n="p2Title">Perancangan Antena Mikrostrip</h3>
+            <p data-i18n="p2Desc">
+              Simulasi geometri patch, penyesuaian impedansi saluran pencatu, serta evaluasi return loss dan pola radiasi untuk komunikasi nirkabel.
+            </p>
+            <div class="project-tags">
+              <span>CST Studio Suite</span>
+              <span>Radio Frequency</span>
+              <span>Microstrip</span>
+            </div>
+            <button type="button" class="project-detail-btn" data-open-project="antenna">
+              <span data-i18n="btnDetail">Lihat Detail</span>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"></path></svg>
+            </button>
+          </article>
+
+          <article class="project-card" data-category="network" data-tools="FTTH" data-project-id="fiber">
+            <div class="project-top">
+              <span class="project-course">Sistem Jaringan Fiber Optik</span>
+              <span class="project-num">03</span>
+            </div>
+            <h3 data-i18n="p3Title">Perancangan Desain Jalur Fiber Optik</h3>
+            <p data-i18n="p3Desc">
+              Pemetaan rute jalur serat optik, pemilihan titik terminasi/distribusi FTTH, perhitungan redaman link, serta teknik splicing dan testing.
+            </p>
+            <div class="project-tags">
+              <span>FTTH</span>
+              <span>Splicing</span>
+              <span>Optical Testing</span>
+            </div>
+            <button type="button" class="project-detail-btn" data-open-project="fiber">
+              <span data-i18n="btnDetail">Lihat Detail</span>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"></path></svg>
+            </button>
+          </article>
+
+          <article class="project-card" data-category="network" data-tools="Cisco Packet Tracer" data-project-id="topology">
+            <div class="project-top">
+              <span class="project-course">Jaringan Komputer</span>
+              <span class="project-num">04</span>
+            </div>
+            <h3 data-i18n="p4Title">Perancangan Topologi Jaringan Komputer</h3>
+            <p data-i18n="p4Desc">
+              Desain topologi jaringan terstruktur lengkap dengan pengalamatan IP, segmentasi subnet, serta konfigurasi dasar router dan switch.
+            </p>
+            <div class="project-tags">
+              <span>Cisco Packet Tracer</span>
+              <span>Router &amp; Switch</span>
+              <span>Subnetting</span>
+            </div>
+            <button type="button" class="project-detail-btn" data-open-project="topology">
+              <span data-i18n="btnDetail">Lihat Detail</span>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"></path></svg>
+            </button>
+          </article>
+
+          <article class="project-card" data-category="iot" data-tools="Web & Database" data-project-id="waterweb">
+            <div class="project-top">
+              <span class="project-course">Pemrograman Web dan Database</span>
+              <span class="project-num">05</span>
+            </div>
+            <h3 data-i18n="p5Title">Web Controlling Penggunaan Debit Air</h3>
+            <p data-i18n="p5Desc">
+              Pembuatan antarmuka web yang terhubung dengan basis data untuk mencatat, memantau, dan mengendalikan penggunaan debit air secara terukur.
+            </p>
+            <div class="project-tags">
+              <span>Web &amp; Database</span>
+              <span>HTML5 / CSS3 / JS</span>
+              <span>Monitoring</span>
+            </div>
+            <button type="button" class="project-detail-btn" data-open-project="waterweb">
+              <span data-i18n="btnDetail">Lihat Detail</span>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"></path></svg>
+            </button>
+          </article>
+
+          <article class="project-card" data-category="iot" data-tools="Broadcasting" data-project-id="broadcast">
+            <div class="project-top">
+              <span class="project-course">Produksi Tim Broadcasting</span>
+              <span class="project-num">06</span>
+            </div>
+            <h3 data-i18n="p6Title">Floor Director — Talkshow Edukatif</h3>
+            <p data-i18n="p6Desc">
+              Pengarahan teknis lapangan, sinkronisasi rundown acara, serta komunikasi lintas kru dalam produksi talkshow edukatif secara berkelompok.
+            </p>
+            <div class="project-tags">
+              <span>Broadcasting</span>
+              <span>Crew Coordination</span>
+              <span>Time Management</span>
+            </div>
+            <button type="button" class="project-detail-btn" data-open-project="broadcast">
+              <span data-i18n="btnDetail">Lihat Detail</span>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"></path></svg>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. CERTIFICATES -->
+    <section class="section" id="certificates" aria-labelledby="certificates-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="certificates-title" data-i18n="certTitle">Pelatihan &amp; Sertifikasi</h2>
+          <p class="section-intro" data-i18n="certIntro">
+            Sertifikasi kompetensi jaringan resmi dari Cisco Networking Academy.
+          </p>
+        </div>
+
+        <div class="cert-grid">
+          <article class="cert-card">
+            <div class="cert-head">
+              <div class="cert-badge" aria-hidden="true">CCNA</div>
+              <span class="mono-pill">2026</span>
+            </div>
+            <h3>CCNA: Enterprise Networking, Security, and Automation</h3>
+            <p class="cert-issuer">Cisco Networking Academy (Cisco Netacad)</p>
+            <details class="cert-details">
+              <summary data-i18n="certScopeLabel">Cakupan kompetensi inti</summary>
+              <p data-i18n="certEnsaScope">
+                Routing dinamis OSPFv2 single-area, Access Control Lists (ACL), Network Address Translation (NAT), konsep WAN &amp; VPN, Quality of Service (QoS), keamanan jaringan enterprise, serta dasar otomatisasi dan programabilitas jaringan.
+              </p>
+            </details>
+            <p class="placeholder-note" data-placeholder="true" data-i18n="certSlotNote">
+              [Opsional: tambahkan tautan verifikasi Credly / sertifikat Netacad]
+            </p>
+          </article>
+
+          <article class="cert-card">
+            <div class="cert-head">
+              <div class="cert-badge" aria-hidden="true">CCNA</div>
+              <span class="mono-pill">2025</span>
+            </div>
+            <h3>CCNA: Switching, Routing, and Wireless Essentials</h3>
+            <p class="cert-issuer">Cisco Networking Academy (Cisco Netacad)</p>
+            <details class="cert-details">
+              <summary data-i18n="certScopeLabel">Cakupan kompetensi inti</summary>
+              <p data-i18n="certSrweScope">
+                Konfigurasi VLAN dan inter-VLAN routing, Spanning Tree Protocol (STP), EtherChannel, DHCPv4/SLAAC, keamanan switch LAN, serta konsep dan konfigurasi dasar Wireless LAN (WLAN).
+              </p>
+            </details>
+            <p class="placeholder-note" data-placeholder="true" data-i18n="certSlotNote">
+              [Opsional: tambahkan tautan verifikasi Credly / sertifikat Netacad]
+            </p>
+          </article>
+
+          <article class="cert-card">
+            <div class="cert-head">
+              <div class="cert-badge" aria-hidden="true">CCNA</div>
+              <span class="mono-pill">2024</span>
+            </div>
+            <h3>CCNA: Introduction to Networks</h3>
+            <p class="cert-issuer">Cisco Networking Academy (Cisco Netacad)</p>
+            <details class="cert-details">
+              <summary data-i18n="certScopeLabel">Cakupan kompetensi inti</summary>
+              <p data-i18n="certItnScope">
+                Arsitektur model OSI &amp; TCP/IP, pengalamatan IPv4/IPv6 dan subnetting (VLSM), dasar Ethernet switching, protokol lapisan transport &amp; aplikasi, serta konfigurasi awal router dan switch Cisco IOS.
+              </p>
+            </details>
+            <p class="placeholder-note" data-placeholder="true" data-i18n="certSlotNote">
+              [Opsional: tambahkan tautan verifikasi Credly / sertifikat Netacad]
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. CONTACT -->
+    <section class="section section-surface" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="contact-title" data-i18n="contactTitle">Kontak Profesional</h2>
+          <p class="section-intro" data-i18n="contactIntro">
+            Terbuka untuk diskusi proyek jaringan IPCore, peluang kerja/magang teknik telekomunikasi, maupun kolaborasi IoT.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info-card">
+            <div class="contact-row">
+              <span class="contact-label">Email</span>
+              <div class="contact-value-row">
+                <a class="contact-link" href="mailto:hahanburhan3@gmail.com">hahanburhan3@gmail.com</a>
+                <button type="button" class="btn btn-secondary btn-xs no-print" id="copy-email" data-email="hahanburhan3@gmail.com">
+                  <span data-i18n="btnCopy">Salin</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="contact-row">
+              <span class="contact-label">WhatsApp</span>
+              <div class="contact-value-row">
+                <a class="contact-link" href="https://wa.me/6288221602821" target="_blank" rel="noopener noreferrer">088221602821</a>
+                <a class="btn btn-secondary btn-xs no-print" href="https://wa.me/6288221602821" target="_blank" rel="noopener noreferrer" data-i18n="btnChatWa">Chat WA</a>
+              </div>
+            </div>
+
+            <div class="contact-row">
+              <span class="contact-label">GitHub</span>
+              <a class="contact-link" href="https://github.com/Burhanudn0208" target="_blank" rel="noopener noreferrer">github.com/Burhanudn0208</a>
+            </div>
+
+            <div class="contact-row">
+              <span class="contact-label">Instagram</span>
+              <a class="contact-link" href="https://www.instagram.com/brhnudn.habibi?gwpx=YmtzamF3bXZzaDUx" target="_blank" rel="noopener noreferrer">@brhnudn.habibi</a>
+            </div>
+
+            <div class="contact-row">
+              <span class="contact-label" data-i18n="contactLocLabel">Wilayah</span>
+              <span class="contact-value">Semarang &amp; Cilacap, Jawa Tengah, Indonesia</span>
+            </div>
+          </div>
+
+          <form class="contact-form no-print" id="contact-form" novalidate>
+            <div class="form-field">
+              <label for="sender-name" data-i18n="formNameLabel">Nama Anda</label>
+              <input id="sender-name" name="name" type="text" autocomplete="name" required placeholder="Contoh: Budi Santoso" />
+              <span class="field-error" id="err-name" aria-live="polite"></span>
+            </div>
+
+            <div class="form-field">
+              <label for="sender-email" data-i18n="formEmailLabel">Email Balasan</label>
+              <input id="sender-email" name="email" type="email" autocomplete="email" required placeholder="nama@domain.com" />
+              <span class="field-error" id="err-email" aria-live="polite"></span>
+            </div>
+
+            <div class="form-field">
+              <label for="sender-subject" data-i18n="formSubjectLabel">Keperluan</label>
+              <input id="sender-subject" name="subject" type="text" required placeholder="Contoh: Peluang Magang / Kolaborasi Proyek" />
+              <span class="field-error" id="err-subject" aria-live="polite"></span>
+            </div>
+
+            <div class="form-field">
+              <label for="sender-message" data-i18n="formMessageLabel">Pesan</label>
+              <textarea id="sender-message" name="message" rows="4" required placeholder="Tuliskan pesan singkat Anda..."></textarea>
+              <span class="field-error" id="err-message" aria-live="polite"></span>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary" data-i18n="formSubmit">Buka Draf Email</button>
+              <span class="form-note" data-i18n="formNote">Membuka aplikasi email Anda tanpa mengirim data ke server pihak ketiga.</span>
+            </div>
+            <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">
+        © <span id="current-year">2026</span> Achmad Burhanudin Habibi · <span data-i18n="footerTag">D4 Teknik Telekomunikasi — Politeknik Negeri Semarang</span>
+      </p>
+      <a class="footer-top" href="#top" data-i18n="backToTop">Kembali ke atas</a>
+    </div>
+  </footer>
+
+  <!-- Project Detail Modal -->
+  <div class="modal-backdrop" id="project-modal" hidden>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="modal-head">
+        <span class="mono-pill" id="modal-course">Mata Kuliah</span>
+        <button type="button" class="btn-icon" id="modal-close" aria-label="Tutup detail proyek">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+            <path d="M18 6 6 18M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+      <h3 id="modal-title" class="modal-title">Judul Proyek</h3>
+      <p id="modal-summary" class="modal-summary"></p>
+
+      <div class="modal-block">
+        <h4 data-i18n="modalScopeHeading">Cakupan Perancangan</h4>
+        <ul id="modal-points" class="modal-list"></ul>
+      </div>
+
+      <div class="modal-block">
+        <h4 data-i18n="modalToolsHeading">Perangkat &amp; Teknologi</h4>
+        <div id="modal-tools" class="project-tags"></div>
+      </div>
+
+      <p class="placeholder-note modal-slot" data-placeholder="true" data-i18n="modalSlotNote">
+        [Opsional: tambahkan tautan file Packet Tracer (.pkt), skematik EasyEDA, atau screenshot CST Studio Anda di data proyek.]
+      </p>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
