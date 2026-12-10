@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8" />
+<title>CV - Achmad Burhanudin Habibi</title>
+<!-- Halaman cetak CV ATS. Dibuka dari tombol "Unduh CV"; lihat README (bagian CV ATS). -->
+<style>
+  @page { size: A4; margin: 12mm 15mm; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: Arial, Helvetica, sans-serif; font-size: 10pt; line-height: 1.34; color: #111; }
+  h1 { margin: 0; font-size: 19pt; letter-spacing: .5px; color: #0B2F66; }
+  .contact { margin: 4px 0 0; text-align: left; }
+  h2 { margin: 12px 0 5px; padding-bottom: 2px; font-size: 11pt; color: #0B2F66; border-bottom: 1.2px solid #0B2F66; text-transform: uppercase; }
+  p { margin: 0 0 4px; text-align: justify; }
+  ul { margin: 2px 0 4px; padding-left: 16px; }
+  li { margin: 0 0 2px; }
+  .row { display: flex; justify-content: space-between; gap: 12px; font-weight: bold; margin-top: 6px; }
+  .row span:last-child { white-space: nowrap; }
+  .sub { margin: 0; font-style: italic; text-align: left; }
+  .item { break-inside: avoid; }
+  /* Tampilan layar: kertas A4 + toolbar; disembunyikan saat dicetak */
+  @media screen {
+    body { background: #E5E7EB; padding: 72px 12px 32px; }
+    .page { width: 210mm; max-width: 100%; min-height: 297mm; margin: 0 auto; padding: 12mm 15mm; background: #fff; box-shadow: 0 4px 24px rgba(0,0,0,.15); }
+    .toolbar { position: fixed; top: 0; left: 0; right: 0; display: flex; justify-content: center; gap: 10px; padding: 12px; background: #0B2F66; z-index: 1; }
+    .toolbar a, .toolbar button { font: 600 14px Arial, sans-serif; padding: 9px 16px; border-radius: 6px; border: 1px solid #fff; color: #fff; background: transparent; text-decoration: none; cursor: pointer; }
+    .toolbar button { background: #FF6B2C; border-color: #FF6B2C; }
+  }
+  @media screen and (max-width: 640px) { .page { min-height: 0; padding: 18px 16px; } }
+  @media print { .toolbar { display: none; } }
+</style>
+</head>
+<body>
+  <div class="toolbar">
+    <a href="../">&larr; Kembali</a>
+    <button type="button" onclick="window.print()">Cetak / Simpan PDF</button>
+  </div>
+  <main class="page">
+  <h1>ACHMAD BURHANUDIN HABIBI</h1>
+  <p class="contact">Semarang, Jawa Tengah | 088221602821 | hahanburhan3@gmail.com<br>
+    linkedin.com/in/achmad-burhanudin-habibi-9a66792a5 | github.com/Burhanudn0208</p>
+
+  <h2>Profil</h2>
+  <p>Mahasiswa D4 Teknik Telekomunikasi, Jurusan Teknik Elektro, Politeknik Negeri Semarang, dengan pengalaman magang sebagai Ops Support IPCore (Divisi NetDev) di PT. Integrasi Jaringan Ekosistem (Weave). Terbiasa mengonfigurasi perangkat jaringan MikroTik, Huawei, dan Nokia, serta memiliki keahlian fiber optik FTTH, desain antena mikrostrip dengan CST Studio Suite, topologi jaringan dengan Cisco Packet Tracer, desain PCB dengan EasyEDA, dan pemrograman IoT dengan Arduino IDE. Memegang tiga sertifikasi Cisco CCNA. Tujuan karier: Network Engineer, Fiber Optic/FTTH Engineer, atau IoT &amp; RF Systems Engineer.</p>
+
+  <h2>Pengalaman Kerja</h2>
+  <div class="item">
+    <div class="row"><span>Ops Support IPCore (Magang)</span><span>Feb 2026 – Jul 2026</span></div>
+    <p class="sub">PT. Integrasi Jaringan Ekosistem (Weave), Divisi NetDev</p>
+    <ul>
+      <li>Mengonfigurasi perangkat jaringan MikroTik, Huawei, dan Nokia sesuai kebutuhan operasional IPCore.</li>
+      <li>Melakukan maintenance dan pengecekan perangkat jaringan di beberapa site.</li>
+      <li>Melakukan monitoring dan troubleshooting jaringan inti bersama tim NetDev.</li>
+    </ul>
+  </div>
+
+  <h2>Pengalaman Akademik &amp; Organisasi</h2>
+  <ul>
+    <li>Merancang topologi jaringan komputer lengkap dengan pengalamatan IP, subnetting, dan konfigurasi router/switch di Cisco Packet Tracer ("Jaringan Komputer").</li>
+    <li>Merancang jalur fiber optik FTTH, termasuk splicing, konektorisasi, pengujian redaman, dan perhitungan link budget ("Sistem Jaringan Fiber Optik").</li>
+    <li>Membuat sistem IoT untuk monitoring dan controlling tanaman selada dengan metode fogponic menggunakan EasyEDA dan Arduino IDE ("Internet of Things").</li>
+    <li>Merancang dan menyimulasikan antena mikrostrip (S11, VSWR, gain) di CST Studio Suite ("Antena dan Saluran Transmisi").</li>
+    <li>Membuat web controlling penggunaan debit air berbasis basis data ("Pemrograman Web dan Database").</li>
+    <li>Floor Director talkshow edukatif dalam tim broadcasting: mengatur rundown, durasi segmen, dan cue narasumber, serta koordinasi kru kamera dan audio ("Broadcasting").</li>
+  </ul>
+
+  <h2>Pendidikan</h2>
+  <div class="item">
+    <div class="row"><span>Politeknik Negeri Semarang – D4 Teknik Telekomunikasi</span><span>2023 – Sekarang</span></div>
+    <p class="sub">Jurusan Teknik Elektro · IPK 3.33</p>
+  </div>
+  <div class="item">
+    <div class="row"><span>SMA Negeri 1 Jeruklegi, Cilacap – Ilmu Pengetahuan Sosial</span><span>2020 – 2023</span></div>
+  </div>
+
+  <h2>Keahlian</h2>
+  <ul>
+    <li><strong>Hard skill:</strong> Fiber Optic &amp; FTTH (Splicing, Konektorisasi, Testing), Konfigurasi Jaringan (Router &amp; Switch, MikroTik, Huawei, Nokia, Cisco), Wireless Communication &amp; Radio Frequency, Internet of Things, Microsoft Office (Word, Excel).</li>
+    <li><strong>Software:</strong> CST Studio Suite, Cisco Packet Tracer, EasyEDA, Arduino IDE, Wireshark, MobaXterm, GNS3, MikroTik WinBox.</li>
+    <li><strong>Soft skill:</strong> Teamwork, Communication, Creativity, Responsibility, Problem Solving, Time Management, Adaptability.</li>
+    <li><strong>Bahasa:</strong> Indonesia (Native), Inggris (Intermediate).</li>
+  </ul>
+
+  <h2>Pelatihan &amp; Sertifikasi</h2>
+  <ul>
+    <li><strong>CCNA: Enterprise Networking, Security, and Automation</strong> – Cisco Networking Academy, 2026</li>
+    <li><strong>CCNA: Switching, Routing, and Wireless Essentials</strong> – Cisco Networking Academy, 2025</li>
+    <li><strong>CCNA: Introduction to Networks</strong> – Cisco Networking Academy, 2024</li>
+  </ul>
+  </main>
+</body>
+</html>
